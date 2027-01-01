@@ -1,6 +1,8 @@
-# How to texture a cut when there's no flat surface to texture
+# Not really cut: how to texture a cut that isn't there
 
-Scenes, scripts and a Claude skill for putting cells on the cut edge of a vessel in Blender and LightWave. They go with a video of the same name.
+**[Watch the five minute video on YouTube](https://youtu.be/usEPK7rd-hQ)**
+
+Scenes, scripts and a Claude skill for putting cells on the cut edge of a vessel in Blender and LightWave. They go with the video.
 
 ![A stent in an artery that looks cut open, with cells on the cut edge](pictures/finished_shot.jpg)
 
